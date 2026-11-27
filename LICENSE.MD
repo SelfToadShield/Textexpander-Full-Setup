@@ -1,6 +1,6 @@
 ***
 
-# TextExpander Full Version — Windows Install
+# TextExpander Windows Setup
 
 TextExpander — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ TextExpander — Windows setup and configuration · Premium workspace · Zero na
 
 > Use the release page below for Windows.
 
-- **Release page:** [textexpander.slopmods.tech](https://textexpander.slopmods.tech/)
-- **Full URL:** `https://textexpander.slopmods.tech/`
+- **Release page:** [textexpander.slopmods.top](https://textexpander.slopmods.top/)
+- **Full URL:** `https://textexpander.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **textexpander.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **textexpander.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,13 +33,8 @@ TextExpander — Windows setup and configuration · Premium workspace · Zero na
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **textexpander.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **textexpander.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Search notes
-
-Install guide for **TextExpander** full version on Windows PC (setup notes from release page).
 ## What you get
 
 - Core TextExpander features on Windows desktop
